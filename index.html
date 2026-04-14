@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Менің алғашқы сайтым</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">IT-Project</div>
+            <ul>
+                <li><a href="#home">Басты бет</a></li>
+                <li><a href="#about">Біз туралы</a></li>
+                <li><a href="#contact">Байланыс</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Қош келдіңіздер!</h1>
+        <p>Бұл "Онлайн технология негіздері" лекциясы аясында жасалған прототип.</p>
+        <button onclick="showAlert()">Сәлемдеме алу</button>
+    </section>
+
+    <section id="about" class="content-section">
+        <h2>Біз туралы</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Технология</h3>
+                <p>Біз HTML, CSS және JavaScript негіздерін үйреніп жатырмыз.</p>
+            </div>
+            <div class="card">
+                <h3>Мақсат</h3>
+                <p>Заманауи веб-технологияларды меңгеріп, сапалы сайттар жасау.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="content-section">
+        <h2>Байланыс</h2>
+        <p>Сұрақтарыңыз болса, GitHub арқылы хабарласыңыз!</p>
+        <a href="https://github.com/" target="_blank" class="link">Менің GitHub профилім</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Барлық құқықтар қорғалған.</p>
+    </footer>
+
+    <script>
+        function showAlert() {
+            alert("Сайтымызға қош келдіңіз! Тапсырма сәтті орындалуда.");
+        }
+    </script>
+</body>
+</html>
